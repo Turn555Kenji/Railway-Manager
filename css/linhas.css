@@ -9,15 +9,16 @@
 }
 
 .btn-remove-stop {
-    background-color: #1e2d40;
+    background-color: #00290a;
+    border: 1px solid #024100;
     color: #94a3b8;
     border: 1px solid #2a3f58;
 }
 
 #btn-add-stop {
-    background-color: #1e2d40;
+    background-color: #00290a;
+    border: 1px solid #024100;
     color: #e2e8f0;
-    border: 1px solid #2a3f58;
     align-self: flex-start;
 }
 

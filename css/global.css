@@ -8,6 +8,15 @@
 
 body {
     background-color: #1a191d;
+
+    background-image: 
+        linear-gradient(rgba(26, 25, 29, 0.85), rgba(26, 25, 29, 0.85)),
+        url("../assets/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
     color: #e2e8f0;
     font-family: Tahoma;
     line-height: 1.6;
@@ -78,7 +87,7 @@ nav a:hover {
 
 nav a.active {
     color: #e2e8f0;
-    background-color: #2a3f58;
+    background-color: #2a5832;
 }
 
 /*main*/
@@ -95,8 +104,8 @@ main {
 /*section/cards*/
 
 section {
-    background-color: #1a2535;
-    border: 1px solid #2a3f58;
+    background-color: #161616;
+    border: 1px solid #013b15;
     border-radius: 6px;
     padding: 1.5rem;
     display: flex;
@@ -110,8 +119,8 @@ section {
 }
 
 .stat-card {
-    background-color: #1e2d40;
-    border: 1px solid #2a3f58;
+    background-color: #0c110e;
+    border: 1px solid #013b15;
     border-radius: 6px;
     padding: 1rem;
     flex: 1;
@@ -138,8 +147,8 @@ label {
 }
 
 input, select {
-    background-color: #0f1923;
-    border: 1px solid #2a3f58;
+    background-color: #000000;
+    border: 1px solid #013b15;;
     border-radius: 6px;
     color: #e2e8f0;
     padding: 0.6rem;
@@ -168,16 +177,15 @@ button[type="submit"] {
 }
 
 .btn-secondary {
-    background-color: #1e2d40;
+    background-color: #1e2329;
     color: #e2e8f0;
     border: 1px solid #2a3f58;
 }
 
-.btn-edit,
-.btn-remove {
-    background-color: #1e2d40;
+.btn-edit, .btn-remove {
+    background-color: #00290a;
     color: #94a3b8;
-    border: 1px solid #2a3f58;
+    border: 1px solid #024100;
 }
 
 /*list item*/
@@ -194,8 +202,8 @@ button[type="submit"] {
     justify-content: space-between;
     gap: 1rem;
     padding: 0.75rem 1rem;
-    background-color: #1e2d40;
-    border: 1px solid #2a3f58;
+    background-color: #0c110e;
+    border: 1px solid #013b15;
     border-radius: 6px;
 }
 
