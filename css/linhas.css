@@ -1,0 +1,29 @@
+.stop {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.stop input {
+    flex: 1;
+}
+
+.btn-remove-stop {
+    background-color: #1e2d40;
+    color: #94a3b8;
+    border: 1px solid #2a3f58;
+}
+
+#btn-add-stop {
+    background-color: #1e2d40;
+    color: #e2e8f0;
+    border: 1px solid #2a3f58;
+    align-self: flex-start;
+}
+
+input[type="color"] {
+    width: 48px;
+    height: 36px;
+    padding: 2px;
+    cursor: pointer;
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <title>Dashboard</title>
+        <link rel="stylesheet" href="css/global.css">
+    </head>
+
+    <body>
+        <header class="nav-header">
+            <a href="index.html" class="nav-brand">
+                <span class="nav-name">Gerenciador de Ferrovias</span>
+            </a>
+
+            <nav>
+                <a href="index.html" target="_self">Dashboard</a>
+                <a href="linhas.html" target="_self">Linhas</a>
+                <a href="trens.html" target="_self">Trens</a>
+            </nav>
+
+            <button class="nav-toggle" id="nav-toggle">Menu</button>
+        </header>
+
+        <main>
+
+            <div>
+                <h1>Dashboard</h1>
+                <p>Visão geral das operações ferroviárias</p>
+                <a href="trens.html" class="btn-escalar">+ Escalar Trem</a>
+                <a href="linhas.html" class="btn-nova-linha">+ Nova Linha</a>
+            </div>
+
+            <section class="stats">
+
+                <article class="stat-card">
+                    <p>Linhas</p>
+                    <p class="stat-value" id="stat-lines">2</p>
+                    <p>cadastradas no sistema</p>
+                </article>
+
+                <article class="stat-card">
+                    <p>Estações</p>
+                    <p class="stat-value" id="stat-stations">10</p>
+                    <p>em todas as linhas</p>
+                </article>
+
+                <article class="stat-card">
+                    <p>Trens</p>
+                    <p class="stat-value" id="stat-trains">5</p>
+                    <p>escalados no total</p>
+                </article>
+
+            </section>
+
+            <div>
+
+                <section>
+                    <div>
+                        <h2>Linhas cadastradas</h2>
+                        <a href="linhas.html">Ver todas →</a>
+                    </div>
+
+                    <!-- mockup-->
+                    <div class="list-items" id="list-lines">
+
+                        <div class="list-item">
+                            <div class="list-item-info">
+                                <span class="list-item-name">Serra Verde Express</span>
+                                <span class="list-item-meta">5 estações - Curitiba -> Sao Paulo</span>
+                            </div>
+                        </div>
+
+                        <div class="list-item">
+                            <div class="list-item-info">
+                                <span class="list-item-name">Serra Amarela</span>
+                                <span class="list-item-meta">5 estações - Sorocaba -> Rio de Janeiro</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- Trens escalados -->
+                <section>
+                    <div>
+                        <h2 class="card-title">Trens escalados</h2>
+                        <a href="trens.html">Ver todos →</a>
+                    </div>
+                    
+                    <!-- mockup -->
+                    <div class="list-items" id="list-trains">
+
+                        <div class="list-item">
+                            <div class="list-item-info">
+                                <span class="list-item-name">Serra Verde 1</span>
+                                <span class="list-item-meta">Serra Verde Express · </span>
+                                <span class="badge badge-ida">ida</span> ·
+                                <span class="mono">08:00</span>
+                            </div>
+                        </div>
+
+                        <div class="list-item">
+                            <div class="list-item-info">
+                                <span class="list-item-name">Expresso Litoral</span>
+                                <span class="list-item-meta">Serra Verde Express · </span>
+                                <span class="badge badge-ida">ida</span> ·
+                                <span class="mono">09:30</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </main>
+        <script src="js/storage.js"></script>
+        <script src="js/dashboard.js"></script>    
+        <script src="js/nav.js"></script>
+    </body>
+</html>

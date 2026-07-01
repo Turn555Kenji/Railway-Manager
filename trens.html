@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <title>Trens</title>
+        <link rel="stylesheet" href="css/global.css">
+    </head>
+
+    <body>
+        <header class="nav-header">
+            <a href="index.html" class="nav-brand">
+                <span class="nav-name">Gerenciador de Ferrovias</span>
+            </a>
+
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="linhas.html">Linhas</a>
+                <a href="trens.html">Trens</a>
+            </nav>
+
+            <button class="nav-toggle" id="nav-toggle">Menu</button>
+        </header>
+
+        <main>
+
+            <div>
+                <h1>Trens</h1>
+                <p>Escale e gerencie os trens por linha</p>
+            </div>
+
+            <!-- Formulário de cadastro -->
+            <section>
+                <h2>Escalar trem</h2>
+
+                <form id="form-train">
+
+                    <div>
+                        <label for="name">Nome do trem</label>
+                        <input type="text" id="name" placeholder="Ex: Serra Verde 1">
+                    </div>
+
+                    <div>
+                        <label for="line">Linha</label>
+                        <select id="line">
+                            <!-- mockup -->
+                            <option value="">Selecione uma linha</option>
+                            <option value="1">Serra Verde Express</option>
+                            <option value="2">Serra Amarela</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="direction">Sentido</label>
+                        <select id="direction">
+                            <option value="ida">Ida</option>
+                            <option value="volta">Volta</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="departure">Horário de partida</label>
+                        <input type="time" id="departure">
+                    </div>
+
+                    <div>
+                        <label for="arrival">Horário de chegada</label>
+                        <input type="time" id="arrival">
+                    </div>
+
+                    <div>
+                        <label for="platform">Plataforma</label>
+                        <input type="number" id="platform" placeholder="Ex: 3" min="1">
+                    </div>
+
+                    <button type="submit">Salvar trem</button>
+
+                </form>
+            </section>
+
+            <!-- Listagem -->
+            <section>
+                <h2>Trens escalados</h2>
+
+                <!-- mockup -->
+                <div id="list-trains">
+
+                    <div class="list-item">
+                        <div class="list-item-info">
+                            <span class="list-item-name">Serra Verde 1</span>
+                            <span class="list-item-meta">
+                                Serra Verde Express ·
+                                <span class="badge badge-ida">ida</span> ·
+                                <span class="mono">08:00 → 14:30</span> ·
+                                Plataforma 2
+                            </span>
+                        </div>
+                        <div class="list-item-acoes">
+                            <button class="btn-edit">Editar</button>
+                            <button class="btn-remove">Remover</button>
+                        </div>
+                    </div>
+
+                    <div class="list-item">
+                        <div class="list-item-info">
+                            <span class="list-item-name">Expresso Litoral</span>
+                            <span class="list-item-meta">
+                                Serra Verde Express ·
+                                <span class="badge badge-ida">ida</span> ·
+                                <span class="mono">09:30 → 16:00</span> ·
+                                Plataforma 1
+                            </span>
+                        </div>
+                        <div class="list-item-acoes">
+                            <button class="btn-edit">Editar</button>
+                            <button class="btn-remove">Remover</button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <script src="js/storage.js"></script>
+        <script src="js/trens.js"></script>
+        <script src="js/nav.js"></script>
+    </body>
+</html> 
